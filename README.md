@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero.svg?v=1" width="100%" alt="Abhishek Dewangan - Full-Stack & AI Developer" />
+<img src="./hero.svg?v=1" width="100%" alt="Abhishek Dewangan - Full-Stack & AI Developer" />
 
 <br/>
 
@@ -19,7 +19,7 @@
 
 </div>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<img src="./divider.svg" width="100%" alt="" />
 
 <table align="center">
   <tr>
@@ -41,11 +41,11 @@
   </tr>
 </table>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<img src="./divider.svg" width="100%" alt="" />
 
 ## 🏆 Competitive Programming at a Glance
 
-<img src="./assets/achievements.svg?v=1" width="100%" alt="900+ problems, LeetCode 1800+, CodeChef 1680+, Global Rank 323" />
+<img src="./achievements.svg?v=1" width="100%" alt="900+ problems, LeetCode 1800+, CodeChef 1680+, Global Rank 323" />
 
 <details>
 <summary><b>📜 Full achievements list (click to expand)</b></summary>
@@ -77,12 +77,12 @@
 
 </div>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<img src="./divider.svg" width="100%" alt="" />
 
 ## 🛠️ Tech Universe
 
 <div align="center">
-<img src="./assets/stack.svg?v=1" width="100%" alt="Tech stack orbiting a full-stack core" />
+<img src="./stack.svg?v=1" width="100%" alt="Tech stack orbiting a full-stack core" />
 
 <br/>
 
@@ -103,7 +103,7 @@
 
 </details>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<img src="./divider.svg" width="100%" alt="" />
 
 ## 🚀 Featured Projects
 
@@ -134,7 +134,7 @@ MERN app with **JWT authentication**, RESTful APIs, CRUD, deadline tracking and 
 
 ![React](https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61dafb) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47a248?style=flat-square&logo=mongodb&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind-38bdf8?style=flat-square&logo=tailwindcss&logoColor=white)
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<img src="./divider.svg" width="100%" alt="" />
 
 ## 💼 Experience & Leadership
 
@@ -172,7 +172,7 @@ Coursework: Data Structures & Algorithms, Object-Oriented Programming, Operating
 
 </details>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<img src="./divider.svg" width="100%" alt="" />
 
 ## 📊 GitHub Analytics
 
@@ -185,13 +185,9 @@ Coursework: Data Structures & Algorithms, Object-Oriented Programming, Operating
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=AbhishekDewangan04&hide_border=true&background=0d1424&ring=ff354f&fire=ff354f&currStreakLabel=247bff&sideLabels=e8ecf5&currStreakNum=e8ecf5&sideNums=247bff&dates=8a94a8" alt="streak" />
 
-<br/>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=AbhishekDewangan04&bg_color=070b16&color=247bff&line=ff354f&point=ffffff&area=true&area_color=247bff&hide_border=true&radius=16" alt="contribution graph" />
-
 </div>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<img src="./divider.svg" width="100%" alt="" />
 
 ## 📫 Let's Build Something Together
 
