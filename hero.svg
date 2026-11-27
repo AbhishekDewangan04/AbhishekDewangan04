@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 340" width="1000" height="340" role="img" aria-label="Abhishek Dewangan - Full-Stack and AI Developer">
+<defs>
+<linearGradient id="hg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#247bff"/><stop offset="1" stop-color="#ff354f"/></linearGradient>
+<linearGradient id="hg2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#247bff"/><stop offset="1" stop-color="#ff354f"/></linearGradient>
+<pattern id="hdots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#247bff" opacity=".22"/></pattern>
+<filter id="hblur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="55"/></filter>
+<clipPath id="hcard"><rect width="1000" height="340" rx="26"/></clipPath>
+<clipPath id="hc1"><rect x="40" y="86" width="600" height="82"/></clipPath>
+<clipPath id="hc2"><rect x="40" y="172" width="600" height="82"/></clipPath>
+<clipPath id="htype"><rect x="60" y="30" width="0" height="40"><animate attributeName="width" from="0" to="330" dur="1.6s" begin="0s" fill="freeze"/></rect></clipPath>
+</defs>
+<style>
+.rise1{animation:rise 1s cubic-bezier(.2,.8,.2,1) .4s both}
+.rise2{animation:rise 1s cubic-bezier(.2,.8,.2,1) .65s both}
+.fade{animation:fade 1s ease 1.2s both}
+.fade2{animation:fade 1s ease 1.6s both}
+.g1{animation:float 9s ease-in-out infinite}
+.g2{animation:float 12s ease-in-out infinite reverse}
+.r1,.r2,.r3,.r4{opacity:0;animation:role 12s infinite}
+.r1{opacity:1} .r2{animation-delay:3s} .r3{animation-delay:6s} .r4{animation-delay:9s}
+.pulse{animation:pulse 2s ease-in-out infinite}
+@keyframes rise{from{opacity:0;transform:translateY(95px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes float{0%,100%{transform:translate(0,0)}50%{transform:translate(40px,-25px)}}
+@keyframes role{0%{opacity:0;transform:translateY(14px)}4%,22%{opacity:1;transform:translateY(0)}26%,100%{opacity:0;transform:translateY(-14px)}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#hcard)">
+<rect width="1000" height="340" fill="#070b16"/>
+<rect width="1000" height="340" fill="url(#hdots)"/>
+<circle class="g1" cx="150" cy="300" r="130" fill="#247bff" opacity=".35" filter="url(#hblur)"/>
+<circle class="g2" cx="880" cy="40" r="120" fill="#ff354f" opacity=".30" filter="url(#hblur)"/>
+</g>
+<rect x="1" y="1" width="998" height="338" rx="25" fill="none" stroke="url(#hg)" stroke-width="2" opacity=".85"/>
+<g clip-path="url(#htype)"><text x="60" y="58" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="20" fill="#247bff" font-weight="700">&gt; hello_world(); // I'm</text></g>
+<g clip-path="url(#hc1)"><text class="rise1" x="56" y="158" font-family="Impact,'Arial Black','Helvetica Neue',Arial,sans-serif" font-size="88" font-weight="900" fill="#e8ecf5" letter-spacing="2">ABHISHEK</text></g>
+<g clip-path="url(#hc2)"><text class="rise2" x="56" y="244" font-family="Impact,'Arial Black','Helvetica Neue',Arial,sans-serif" font-size="88" font-weight="900" fill="url(#hg2)" letter-spacing="2">DEWANGAN</text></g>
+<g class="fade">
+<line x1="690" y1="92" x2="690" y2="236" stroke="url(#hg)" stroke-width="2" opacity=".6"/>
+<text x="716" y="112" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="14" fill="#8a94a8" letter-spacing="2">// CURRENTLY</text>
+<circle class="pulse" cx="700" cy="108" r="0" fill="#ff354f"/>
+<g font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="22" font-weight="700" fill="#247bff">
+<text class="r1" x="716" y="160">Full-Stack Developer</text>
+<text class="r2" x="716" y="160">AI / ML Builder</text>
+<text class="r3" x="716" y="160">Competitive Coder</text>
+<text class="r4" x="716" y="160">CSE @ NIT Raipur</text>
+</g>
+<text x="716" y="196" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="14" fill="#8a94a8">3&#9733; CodeChef  |  LC peak 1800+</text>
+<text x="716" y="222" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="14" fill="#8a94a8">900+ problems solved</text>
+</g>
+<g class="fade2">
+<text x="60" y="288" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="18" fill="#e8ecf5" opacity=".9">Building AI-powered full-stack apps and solving problems for fun.</text>
+<text x="60" y="318" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13" fill="#8a94a8">Raipur, C.G.  &#183;  Web Dev Intern @ Internpe  &#183;  B.Tech 2024&#8211;2028</text>
+</g>
+</svg>

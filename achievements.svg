@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220" width="1000" height="220" role="img" aria-label="Competitive programming highlights">
+<defs><linearGradient id="ag" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#247bff"/><stop offset="1" stop-color="#ff354f"/></linearGradient></defs>
+<style>
+.card{animation:up .9s cubic-bezier(.2,.8,.2,1) both}
+.c1{animation-delay:.15s} .c2{animation-delay:.3s} .c3{animation-delay:.45s}
+@keyframes up{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:translateY(0)}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<g class="card c0"><rect x="10" y="14" width="230" height="192" rx="20" fill="#0d1424" stroke="url(#ag)" stroke-width="1.6"/>
+<rect x="70" y="30" width="110" height="3" rx="2" fill="url(#ag)"/>
+<text x="125" y="104" text-anchor="middle" font-family="Impact,'Arial Black','Helvetica Neue',Arial,sans-serif" font-size="58" fill="url(#ag)">900+</text>
+<text x="125" y="144" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="14" font-weight="700" fill="#e8ecf5" letter-spacing="1.5">PROBLEMS SOLVED</text>
+<text x="125" y="172" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12" fill="#8a94a8">across all platforms</text></g>
+<g class="card c1"><rect x="260" y="14" width="230" height="192" rx="20" fill="#0d1424" stroke="url(#ag)" stroke-width="1.6"/>
+<rect x="320" y="30" width="110" height="3" rx="2" fill="url(#ag)"/>
+<text x="375" y="104" text-anchor="middle" font-family="Impact,'Arial Black','Helvetica Neue',Arial,sans-serif" font-size="58" fill="url(#ag)">1800+</text>
+<text x="375" y="144" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="14" font-weight="700" fill="#e8ecf5" letter-spacing="1.5">LEETCODE PEAK</text>
+<text x="375" y="172" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12" fill="#8a94a8">Top 7.76% globally</text></g>
+<g class="card c2"><rect x="510" y="14" width="230" height="192" rx="20" fill="#0d1424" stroke="url(#ag)" stroke-width="1.6"/>
+<rect x="570" y="30" width="110" height="3" rx="2" fill="url(#ag)"/>
+<text x="625" y="104" text-anchor="middle" font-family="Impact,'Arial Black','Helvetica Neue',Arial,sans-serif" font-size="58" fill="url(#ag)">1680+</text>
+<text x="625" y="144" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="14" font-weight="700" fill="#e8ecf5" letter-spacing="1.5">CODECHEF RATING</text>
+<text x="625" y="172" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12" fill="#8a94a8">3-star coder</text></g>
+<g class="card c3"><rect x="760" y="14" width="230" height="192" rx="20" fill="#0d1424" stroke="url(#ag)" stroke-width="1.6"/>
+<rect x="820" y="30" width="110" height="3" rx="2" fill="url(#ag)"/>
+<text x="875" y="104" text-anchor="middle" font-family="Impact,'Arial Black','Helvetica Neue',Arial,sans-serif" font-size="58" fill="url(#ag)">#323</text>
+<text x="875" y="144" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="14" font-weight="700" fill="#e8ecf5" letter-spacing="1.5">GLOBAL RANK</text>
+<text x="875" y="172" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12" fill="#8a94a8">CodeChef Starters 251</text></g>
+</svg>
