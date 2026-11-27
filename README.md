@@ -1,23 +1,32 @@
 <!-- ===================== HERO ===================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:070b16,50:247bff,100:ff354f&height=220&section=header&text=Abhishek%20Dewangan&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=B.Tech%20CSE%20%40%20NIT%20Raipur%20%7C%20Full-Stack%20%26%20AI%20Developer&descSize=18&descAlignY=60" width="100%" alt="header" />
+<table align="center">
+  <tr>
+    <td align="center" width="230">
+      <img src="./passport%20size%20photo.png" width="190" alt="Abhishek Dewangan" />
+    </td>
+    <td align="left">
+      <h1>Abhishek Dewangan</h1>
+      <b>B.Tech CSE @ NIT Raipur · Full-Stack & AI Developer</b><br/>
+      <i>Web Development Intern @ Internpe</i><br/><br/>
+      <i>I build AI-powered, full-stack web apps and solve problems for fun.</i>
+    </td>
+  </tr>
+</table>
 
 <a href="https://github.com/AbhishekDewangan04">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=247BFF&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B+I'm+Abhishek;Full-Stack+MERN+Developer;AI+%2F+ML+Project+Builder;Competitive+Programmer+%7C+3%E2%98%85+CodeChef;Building+things+that+look+and+work+great" alt="Typing SVG" />
 </a>
 
-<br/>
-
-**Web Development Intern @ Internpe · CSE Undergrad @ NIT Raipur (2024–2028)**
-*I build AI-powered, full-stack web apps and solve problems for fun.*
-
-<br/>
+<br/><br/>
 
 <a href="https://newportfolio-cyan-six.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-070b16?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/abhishek-dewangan-30a176317"><img src="https://img.shields.io/badge/LinkedIn-247bff?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:abhishekdewangan8910@gmail.com"><img src="https://img.shields.io/badge/Email-ff354f?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://github.com/AbhishekDewangan04"><img src="https://img.shields.io/badge/GitHub-070b16?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+
+<br/>
 
 <img src="https://komarev.com/ghpvc/?username=AbhishekDewangan04&label=Profile%20views&color=247bff&style=flat-square" alt="views" />
 
@@ -135,7 +144,5 @@
 <br/><br/>
 
 *"Build. Ship. Solve. Repeat."* ⚡
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff354f,50:247bff,100:070b16&height=120&section=footer" width="100%" alt="footer" />
 
 </div>
