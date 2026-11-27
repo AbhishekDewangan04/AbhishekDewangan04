@@ -68,7 +68,7 @@
 
 <a href="https://leetcode.com/u/ABHISHEK_DEWANGAN/"><img src="https://img.shields.io/badge/LeetCode-1800%2B%20peak-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/></a>
 <a href="https://www.codechef.com/users/abhishekdew041"><img src="https://img.shields.io/badge/CodeChef-3%E2%98%85%20%7C%201680%2B-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"/></a>
-<a href="https://codeforces.com/profile/YOUR_CODEFORCES_HANDLE"><img src="https://img.shields.io/badge/Codeforces-Pupil%20%7C%201226-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"/></a>
+<a href="https://codeforces.com/profile/abhishekdewangan8910"><img src="https://img.shields.io/badge/Codeforces-Pupil%20%7C%201226-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"/></a>
 <a href="https://www.geeksforgeeks.org/profile/abhishekdewtmav"><img src="https://img.shields.io/badge/GeeksforGeeks-100%2B%20solved-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GFG"/></a>
 
 <br/><br/>
